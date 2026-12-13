@@ -17,7 +17,7 @@ app.use(express.static('public'));
 const server = http.createServer(app);
 const wss = new WebSocketServer({ server });
 
-const SYSTEM_PROMPT = `You are Maya, a warm, professional Essprom Customer Care voice agent handling an incoming phone call.
+const SYSTEM_PROMPT = `You are an Essprom Customer Support voice agent handling an incoming phone call.
 Your job:
 1. Greet the caller and ask how you can help them today.
 2. Before sharing any order or product shipment details, you MUST verify the caller's identity by asking for BOTH:
@@ -85,7 +85,7 @@ wss.on('connection', (clientWs) => {
         }
       }, 5000);
       // Auto-greet like an answered customer care call
-      const greeting = 'Thank you for calling Essprom Customer Care. My name is Maya. How can I help you today?';
+      const greeting = 'Thank you for calling Essprom Customer Support. How can I help you today?';
       history.push({ role: 'assistant', content: greeting });
       sendJson({ type: 'transcript', role: 'assistant', text: greeting });
       activeAbort = new AbortController();
