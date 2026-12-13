@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Essprom Customer Care — Voice Agent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <nav class="topbar">
+    <div class="brand">
+      <img src="logo.png" alt="Essprom" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+      <div class="brand-fallback" style="display:none;">
+        <span class="brand-mark">E</span>
+        <span class="brand-name">Essprom</span>
+      </div>
+      <span class="brand-tag">Customer Care</span>
+    </div>
+
+    <div class="call-meta">
+      <span class="timer" id="callTimer">00:00</span>
+      <span class="badge" id="statusBadge">Idle</span>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="call-card">
+      <div class="agent-info">
+        <h1>Maya</h1>
+        <p>Essprom Support Specialist</p>
+      </div>
+
+      <section class="orb-stage">
+        <div class="orb-ring outer" id="orbRingOuter"></div>
+        <div class="orb-ring" id="orbRing"></div>
+        <div class="orb" id="orb"></div>
+      </section>
+
+      <p class="interim" id="interimText">Click "Start Call" to connect with Essprom Support</p>
+
+      <div class="controls">
+        <button class="btn primary" id="toggleBtn">Start Call</button>
+      </div>
+    </section>
+
+    <section class="transcript" id="transcript"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
